@@ -5,8 +5,8 @@
 # global properties
 properties() { '
 kernel.string=SM-A245F-CustomKernel_Shell_Sh0ck
-do.devicecheck=1
-do.modules=0
+do.devicecheck=0
+do.modules=1
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
